@@ -32,7 +32,7 @@ sudo install -Dm755 target/release/vse /usr/local/bin/vse
 Or install directly via Cargo:
 
 ```sh
-cargo install --path .
+cargo install verysimpleeditor
 ```
 
 ## Usage
